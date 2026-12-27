@@ -3,8 +3,6 @@ package com.jesuitasrioja.android_entrega9.ui
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
-import android.view.Menu
-import android.view.MenuItem
 import android.view.View
 import android.view.ViewGroup
 import androidx.databinding.DataBindingUtil
@@ -44,25 +42,5 @@ class SongsListFragment : Fragment() {
 
         binding.buttonAddSong.setOnClickListener{this.findNavController().navigate(R.id.action_songsListFragment_to_addSongFragment)}
         //binding.textViewSongList = listSongs
-    }
-
-    //Menu
-
-    //CrearMenu
-    override fun onCreateOptionsMenu(menu: Menu?): Boolean {
-        menuInflater.inflate(R.menu.menu, menu)
-        return true
-    }
-
-    //Funciones del Menu
-    override fun onOptionsItemSelected(item: MenuItem): Boolean {
-        return when (item.itemId) {
-            //Mail
-            R.id.action_delete -> {
-                SongDatabase.getInstance(requireContext()).songDao().deleteAllSongs()
-                return true
-            }
-            else -> super.onOptionsItemSelected(item)
-        }
     }
 }
