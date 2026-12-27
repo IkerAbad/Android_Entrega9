@@ -5,8 +5,8 @@ Entrega de Android del ciclo de DAM (abril de 2023). Es una app en Kotlin para g
 ## Qué hay
 
 - `AddSongFragment` y `SongsListFragment`, conectados con el componente de navegación (`res/navigation/navigation.xml`).
-- `Song`, `SongDao` y `SongDatabase` con Room (versión 2.5.1). El DAO tiene consultas para listar, ordenar por año, buscar por título y por año, actualizar y borrar.
-- `SongsViewModel` conecta la base de datos con las pantallas.
+- `Song`, `SongDao` y `SongDatabase` con Room (versión 2.5.1). El DAO tiene consultas para añadir, listar, ordenar por año y borrar todas las canciones.
+- `SongsViewModel` está empezado: las pantallas usan el DAO directamente.
 
 ## Cómo abrirlo
 
@@ -21,8 +21,8 @@ Android hand-in from my DAM vocational course (April 2023). A Kotlin app that st
 ## What's inside
 
 - `AddSongFragment` and `SongsListFragment`, connected with Jetpack Navigation (`res/navigation/navigation.xml`).
-- `Song`, `SongDao` and `SongDatabase` using Room (version 2.5.1). The DAO has queries to list, sort by year, search by title and by year, update and delete.
-- `SongsViewModel` connects the database to the screens.
+- `Song`, `SongDao` and `SongDatabase` using Room (version 2.5.1). The DAO has queries to add, list, sort by year and delete every song.
+- `SongsViewModel` is only started: the screens use the DAO directly.
 
 ## Opening it
 
